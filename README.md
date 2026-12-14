@@ -2,7 +2,7 @@
 
 ## Certificados Claude Academy
 
-Cursos sobre o uso do Claude e a colaboração com inteligência artificial. Comprovantes de conclusão emitidos pela Claude Academy em **14 de dezembro de 2026**, no nome **Bruna**.
+Comprovantes de conclusão emitidos pela Claude Academy
 
 Clique em uma imagem para abrir o respectivo certificado oficial.
 
