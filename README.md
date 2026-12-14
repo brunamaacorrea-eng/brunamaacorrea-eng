@@ -1,5 +1,9 @@
 # Olá, eu sou a Bruna 👋
 
+<p align="center">
+  <img src="gato-alien-digitando_2026-12-14.gif" width="360" alt="Gatinho alienígena verde em pixel art, sentado ao computador num quarto escuro, digitando com as patinhas enquanto a tela ilumina seu rosto">
+</p>
+
 ## Certificados Claude Academy
 
 Comprovantes de conclusão emitidos pela Claude Academy
