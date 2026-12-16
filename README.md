@@ -1,7 +1,7 @@
 # Olá, eu sou a Bruna 👋
 
 <p align="center">
-  <img src="gato-alien-nave_2026-12-16.gif" width="576" alt="Gatinho alienígena verde em pixel art pilotando uma nave espacial, desviando de planetas e asteroides">
+  <img src="gato-alien-nave_2026-12-16.gif" width="100%" alt="Gatinho alienígena verde em pixel art pilotando uma nave espacial, desviando de planetas e asteroides">
 </p>
 
 ## Certificados Claude Academy

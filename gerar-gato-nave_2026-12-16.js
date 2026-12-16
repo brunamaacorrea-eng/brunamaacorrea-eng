@@ -17,7 +17,7 @@ const path = require('path');
 const zlib = require('zlib');
 
 const W = 192, H = 96;   // grade pequena: 1 quadradinho = 1 pixel do joguinho
-const ESCALA = 3;        // ampliacao sem borrar (576 x 288 no final)
+const ESCALA = 6;        // ampliacao sem borrar (1152 x 576 no final: ocupa a largura toda do perfil)
 const N = 96;            // quadros na volta completa
 const ATRASO = 6;        // centesimos de segundo por quadro (96 x 0,06 = 5,76 s)
 const VEL = 5;           // velocidade de planetas e asteroides (pixels por quadro)
