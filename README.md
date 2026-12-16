@@ -4,10 +4,6 @@
   <img src="gato-alien-nave_2026-12-16.gif" width="576" alt="Gatinho alienígena verde em pixel art pilotando uma nave espacial, desviando de planetas e asteroides">
 </p>
 
-<p align="center">
-  <img src="gato-alien-digitando_2026-12-14.gif" width="360" alt="Gatinho alienígena verde em pixel art, sentado ao computador num quarto escuro, digitando com as patinhas enquanto a tela ilumina seu rosto">
-</p>
-
 ## Certificados Claude Academy
 
 Comprovantes de conclusão emitidos pela Claude Academy
