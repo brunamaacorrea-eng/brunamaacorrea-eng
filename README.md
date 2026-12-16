@@ -1,10 +1,20 @@
 # Olá, eu sou a Bruna 👋
 
 <p align="center">
+  <img src="faixa-verde-alien_2026-12-16.svg" width="100%" alt="Faixa verde alienígena em pixel art com o nome BRUNA e duas navezinhas">
+</p>
+
+<p align="center">
   <img src="gato-alien-nave_2026-12-16.gif" width="100%" alt="Gatinho alienígena verde em pixel art pilotando uma nave espacial, desviando de planetas e asteroides">
 </p>
 
+## Sobre mim
+
+Estou começando no desenvolvimento de jogos focados no Roblox e na criação de objetos 3D, feitos com a ajuda do Claude.
+
 ## Certificados Claude Academy
+
+<img src="gato-alien-digitando_2026-12-14.gif" align="right" width="160" alt="Gatinho alienígena verde em pixel art, sentado ao computador num quarto escuro, digitando com as patinhas enquanto a tela ilumina seu rosto">
 
 Comprovantes de conclusão emitidos pela Claude Academy
 
